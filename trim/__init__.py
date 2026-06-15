@@ -28,6 +28,12 @@ from trim.infocore import (
     null_model,
     Theta_score_null_model
 )
+from trim.fast import (
+    mine,
+    observed_scores,
+    randomization_null,
+    gaussian_null
+)
 from trim.computation import (
     create_node_edge_incidence_matrix,
     extract_by_std,
@@ -85,6 +91,10 @@ __all__ = [
     "null_model_results",
     "null_model",
     "Theta_score_null_model",
+    "mine",
+    "observed_scores",
+    "randomization_null",
+    "gaussian_null",
     "entropy",
     "to_edge",
     "MI_MIC_merge",
